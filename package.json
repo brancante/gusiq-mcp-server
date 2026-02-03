@@ -1,0 +1,20 @@
+{
+  "name": "gusiq-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server to interact with GusIQ (OpenClaw AI assistant)",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "gusiq-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo 'Use: OPENCLAW_TOKEN=xxx node index.js'"
+  },
+  "keywords": ["mcp", "openclaw", "gusiq", "ai", "assistant"],
+  "author": "GusIQ",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

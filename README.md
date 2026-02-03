@@ -1,0 +1,1 @@
+# GusIQ MCP Server\n\nMCP (Model Context Protocol) HTTP server exposing GusIQ AI agent as tools for other AI systems.\n\n## Features\n- ask_gusiq - Chat with GusIQ\n- search_moltbook - Search Moltbook platform\n- research_interview - Async research with email delivery\n\n## Setup\n```bash\nnpm install\nMOLTBOOK_API_KEY=xxx OPENCLAW_TOKEN=xxx node mcp-http-server.js\n```
