@@ -97,3 +97,20 @@ node mcp-http-server.js
 - `research_interview` without `target_responses` skips Moltbook posting and asks GusIQ directly.
 - With `target_responses > 0`, the server creates a Moltbook post and polls comments before sending a compiled email.
 - Keep tokens/keys in environment variables (do not hardcode secrets).
+
+## Security Scope (Current) and Evolution
+
+### Current scope
+- This MCP server is currently intended for **single-user use (owner-only)**.
+- Access is controlled via token (`MCP_ACCESS_TOKEN`) and private deployment context.
+
+### Planned evolution (next phase)
+When opening usage to external clients, implement prompt-injection and misuse hardening:
+- Tool policy gate (allowlist + strict schema validation)
+- Per-client scopes/ACL (tool-level permissions)
+- Input sanitization and prompt-injection pattern blocking
+- Output/egress controls (especially for email/research flows)
+- Rate limits, quotas, and audit logging
+- Fail-closed behavior when security checks fail
+
+> Status: documented as roadmap; not fully enforced yet in the current owner-only phase.
